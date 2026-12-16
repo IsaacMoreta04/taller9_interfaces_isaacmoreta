@@ -1,17 +1,1 @@
-# Portafolio de Isaac Moreta
-
-Portafolio web hecho con React y Vite para la asignatura Diseño de Interfaces (EPN).
-
-## Ejecutar en local
-
-```bash
-npm install
-npm run dev
-```
-
-## Estructura
-
-- `src/components`: secciones de la página
-- `src/data`: textos, proyectos y habilidades
-- `src/hooks`: hook propio `useSeccionActiva`
-- `public`: ilustraciones
+<img width="1920" height="2803" alt="image" src="https://github.com/user-attachments/assets/67ad2552-7eb9-4405-b500-4fba0134853d" />
